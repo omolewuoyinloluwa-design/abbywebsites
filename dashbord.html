@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GOD'S ABBY | Owner Dashboard</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body class="dashboard-page">
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <h2>GOD'S <span>ABBY.</span></h2>
+
+        <p>OWNER PANEL</p>
+
+        <a href="#overview">Dashboard</a>
+        <a href="#orders">Orders</a>
+        <a href="#products">Products</a>
+        <a href="#customers">Customers</a>
+        <a href="#sales">Sales</a>
+
+        <button id="logoutButton">LOG OUT</button>
+
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Dashboard Overview</h1>
+                <p>Welcome to your store management panel.</p>
+            </div>
+
+            <span>GOD'S ABBY</span>
+        </header>
+
+
+        <section class="stats" id="overview">
+
+            <div class="stat-card">
+                <p>Total Sales</p>
+                <h2 id="totalSales">₦0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Total Orders</p>
+                <h2 id="totalOrders">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Paid Orders</p>
+                <h2 id="paidOrders">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Pending Orders</p>
+                <h2 id="pendingOrders">0</h2>
+            </div>
+
+        </section>
+
+
+        <section class="dashboard-section" id="orders">
+
+            <h2>Recent Orders</h2>
+<div class="table-container">
+    <table>
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Amount</th>
+                <th>Payment</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody id="ordersTable">
+            <tr>
+                <td colspan="6">No orders available yet.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+        </section>
+
+
+      <section class="dashboard-section" id="products">
+
+    <h2>Product Management</h2>
+    <p>Add and manage products in your store.</p>
+
+    <div class="product-form">
+
+        <h3>Add New Product</h3>
+
+        <input type="text" id="productName" placeholder="Product Name">
+
+        <input type="number" id="productPrice" placeholder="Product Price">
+
+        <select id="productCategory">
+    <option value="">Select Category</option>
+    <option value="haircare">Haircare</option>
+    <option value="skincare">Skincare</option>
+    <option value="makeup">Makeup</option>
+    <option value="accessories">Accessories</option>
+</select>
+
+        <input type="text" id="productImage" placeholder="Product Image URL">
+
+        <textarea id="productDescription" placeholder="Product Description"></textarea>
+
+        <button id="addProductButton">ADD PRODUCT</button>
+
+    </div>
+
+    <div class="table-container">
+
+        <h3>Available Products</h3>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="productsTable">
+                <tr>
+                    <td colspan="4">No products available yet.</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</section>
+
+
+        <section class="dashboard-section" id="customers">
+            <h2>Customers</h2>
+            <p>Your customer records will appear here after database setup.</p>
+        </section>
+
+
+        <section class="dashboard-section" id="sales">
+            <h2>Sales Reports</h2>
+            <p>Your recorded sales will appear here.</p>
+        </section>
+
+    </main>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="admin.js"></script>
+
+</body>
+</html>
